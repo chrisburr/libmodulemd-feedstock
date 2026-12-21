@@ -6,3 +6,7 @@ bot:
 github:
   branch_name: main
   tooling_branch_name: main
+build_platform:
+  linux_aarch64: linux_aarch64
+provider:
+  linux_aarch64: github_actions
